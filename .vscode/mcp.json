@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "sonic-api": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./build/index.js"]
+    }
+  }
+}
